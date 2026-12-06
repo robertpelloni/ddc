@@ -140,3 +140,9 @@ Key project analysis/report documents:
 - Modernization / integration work in this repo: subsequent contributors
 - DDC onset port: Robert Pelloni
 - FFR difficulty model integration: Robert Pelloni
+
+## Fork/mirror provenance
+
+> Preserved from origin/master README (Protocol #277 sync line, merged 2026-12-07):
+>
+> Fork/mirror of **Dance Dance Convolution (DDC)** — dataset tools and models for automatic stepchart (dance game chart) generation from music — kept in Robert Pelloni's rhythm-game reference library. DDC is part of the lineage his own chart-generation work builds on (see `robertpelloni/fcdm`, the Fitness Center Dance Machine, and `robertpelloni/ddc_onset`). For documentation, model details, and the canonical project, see the upstream Dance Dance Convolution project.
